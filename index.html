@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="estilo.css">
 <script>if(!matchMedia("(prefers-reduced-motion:reduce)").matches)document.documentElement.classList.add("js")</script></head><body>
 
-<nav><div class="miolo"><a href="#historia">História</a><a href="#para">O Pará</a><a href="#jogo">O jogo</a><a href="#mundo">Mundo</a><a href="#gente">Personagens</a><a href="#telas">Telas</a><button id="pausa" type="button" aria-pressed="false">Pausar<span> animações</span></button></div></nav>
+<nav><div class="miolo"><a href="#novidades">Novidades</a><a href="#historia">História</a><a href="#para">O Pará</a><a href="#jogo">O jogo</a><a href="#mundo">Mundo</a><a href="#gente">Personagens</a><a href="#telas">Telas</a><button id="pausa" type="button" aria-pressed="false">Pausar<span> animações</span></button></div></nav>
 
 <header class="capa" id="capa"><div class="palco" role="img" aria-label="Orla de uma cidade paraense ao entardecer, com casario antigo, trapiche, canoa, açaizeiro e mangue"><i class="nuvens"></i><img class="frente" src="img/o-frente.webp" alt=""><img class="canoa" src="img/o-canoa.webp" alt=""><canvas data-cena="orla"></canvas></div><i class="tarde"></i>
 <div class="texto"><h1><img src="img/marca.webp" alt="Rua & Raízes"></h1>
@@ -15,6 +15,21 @@
 <div class="acoes"><a class="botao" href="#para">Conhecer esse Pará</a><a class="leve" href="#telas">Ver as telas</a></div></div></div></header>
 
 <main>
+<section class="faixa novidades" id="novidades"><div class="miolo">
+<h2>Novidades</h2>
+<p>O diário do desenvolvimento. Todo dia entra uma notícia nova aqui em cima.</p>
+<ol class="diario">
+<!-- NOVA ENTRADA: copie um <li> inteiro, cole logo abaixo desta linha e troque data, título, texto e imagem. A mais nova fica sempre em cima. -->
+<li><article><img src="img/g-rua-da-banca.png" alt="Rua da banca com feira, banca de jornal, padaria e mercadinho, no visual novo da cidade" loading="lazy"><div><time datetime="2026-12-23">23 de dezembro</time><h3>A cidade ganhou cara nova</h3><ul>
+<li>Visual novo, mais antigo e cinza-azulado, com cara de bairro paraense de verdade.</li>
+<li>Prontas para montar: rua da banca, com feira, padaria e mercadinho, a Praça Central com coreto, a oficina do Zeca, o pátio de carros usados e as ruas de casas.</li>
+<li>O mapa antigo saiu. A cidade nova está entrando no jogo, rua por rua.</li>
+<li>O gato agora sente fome, come ração, ganha carinho e tira um cochilo.</li>
+<li>O jornal sai da bolsa e voa até a porta, e a bolsa mostra quantos faltam.</li>
+<li>O sítio do Seu Benedito foi refeito, com os bois andando pelo pasto.</li>
+</ul></div></article></li>
+</ol></div></section>
+
 <section class="historia" id="historia"><div class="fixo"><canvas data-cena="historia" aria-hidden="true"></canvas><div class="abre">
 <h2>Tudo começa em Viseu</h2>
 <p>Um jovem do interior do Pará perde a mãe, que cuidava de tudo. Sem parentes por perto, ele junta o que cabe numa bolsa e parte.</p></div>
@@ -73,10 +88,16 @@
 <section class="faixa telas" id="telas"><div class="miolo">
 <div class="topo"><h2>Telas do desenvolvimento</h2><div><button id="ant" aria-label="Tela anterior">&lt;</button> <button id="prox" aria-label="Próxima tela">&gt;</button></div></div>
 <div class="rolo" id="rolo" tabindex="0" role="region" aria-label="Galeria de telas do jogo">
-<figure><img src="img/tela-chegada.png" alt="Protagonista ao lado do ônibus na rodoviária"><figcaption>A chegada na rodoviária.</figcaption></figure>
-<figure><img src="img/tela-lucia.png" alt="Conversa com Dona Lúcia na frente do centro comunitário"><figcaption>Dona Lúcia recebe você no centro comunitário.</figcaption></figure>
-<figure><img src="img/tela-entrega.png" alt="Entrega de jornal em uma casa amarela"><figcaption>Entrega de jornais no bairro.</figcaption></figure>
-<figure><img src="img/tela-regar.png" alt="Protagonista regando um canteiro no sítio"><figcaption>Regando o cheiro-verde no sítio do Seu Benedito.</figcaption></figure>
+<figure><img src="img/g-rua-da-banca.png" alt="Rua com feira, banca de jornal, padaria e mercadinho" loading="lazy"><figcaption>A rua da banca, com feira, padaria e mercadinho.</figcaption></figure>
+<figure><img src="img/g-praca.png" alt="Praça com chafariz, coreto, mangueiras, quadro de avisos e balanço" loading="lazy"><figcaption>A Praça Central, com coreto, chafariz e mangueiras.</figcaption></figure>
+<figure><img src="img/g-patio.png" alt="Pátio de carros usados ao lado de uma casa com placa de quartos" loading="lazy"><figcaption>O pátio de carros usados do Valdir.</figcaption></figure>
+<figure><img src="img/g-ruas.png" alt="Ruas de casas coloridas, com quintais, caixas d'água e varais" loading="lazy"><figcaption>As ruas de casas do bairro.</figcaption></figure>
+<figure><img src="img/g-dona-lucia.png" alt="Dona Lúcia dentro do centro comunitário" loading="lazy"><figcaption>Dona Lúcia no centro comunitário.</figcaption></figure>
+<figure><img src="img/g-entrega.gif" alt="Protagonista jogando o jornal na porta de uma casa" loading="lazy"><figcaption>O jornal voando até a porta.</figcaption></figure>
+<figure><img src="img/g-gato.gif" alt="Gato laranja na calçada, perto do protagonista" loading="lazy"><figcaption>O gato, sempre por perto.</figcaption></figure>
+<figure><img src="img/g-sitio.png" alt="Sítio com casa de madeira, curral, roça plantada e mata em volta" loading="lazy"><figcaption>O sítio do Seu Benedito.</figcaption></figure>
+<figure><img src="img/g-canteiro.png" alt="Protagonista regando o canteiro no sítio" loading="lazy"><figcaption>Regando o canteiro no sítio.</figcaption></figure>
+<figure><img src="img/g-pasto.png" alt="Bois pastando perto de uma mangueira" loading="lazy"><figcaption>Os bois no pasto.</figcaption></figure>
 </div></div></section>
 
 </main>

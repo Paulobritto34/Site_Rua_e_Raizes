@@ -199,3 +199,14 @@ footer{padding-top:0}.fim{width:calc(100% + 2*max(5vw,16px));margin:0 calc(-1*ma
 .js .historia canvas{height:62%}.js .historia .fixo::after{inset:44% 0 0;background:linear-gradient(transparent,var(--casa) 32%)}.js .abre,.js .historia figcaption{bottom:auto;top:58%}}
 @media(min-aspect-ratio:5/2){.js .palco{animation:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.fruta,.carapana,.chuva .escolha{display:none}}
+
+/* Novidades: diário do desenvolvimento */
+.novidades{background:#12343a}
+.novidades h2+p{margin-top:16px}
+.diario{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:32px}
+.diario>li article{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start;background:#0a2529;padding:clamp(16px,2.4vw,28px)}
+.diario img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.diario time{display:block;font:400 22px/1 Tiny5,Rubik,sans-serif;color:var(--sol);margin-bottom:10px}
+.diario h3{font-size:clamp(28px,3vw,36px);margin-bottom:12px}
+.diario ul{margin:0;padding-left:1.1em}.diario ul li{margin:0 0 6px}
+@media(max-width:820px){.diario>li article{grid-template-columns:minmax(0,1fr)}}
