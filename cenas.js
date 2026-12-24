@@ -90,7 +90,7 @@ D.chuva={pinta(c,t,W,H,dt){ch.t0??=t;const ph=(t-ch.t0)%26,n=suave((ph-9)/2.5)*(
  const g=H-50,m=floor(W/2);R(c,'#aca5a6',0,g-9,W,60);for(let x=m%22-22;x<W;x+=22)R(c,'#a59ea0',x,g+2,1,12);R(c,'#756d77',0,g+14,W,3);R(c,'#6d6c7d',0,g+17,W,60);for(let x=0;x<W;x+=40)R(c,'#c4c2be',x,H-9,18,2);
  P(c,'k-tabua-verde',m-500,g);P(c,'k-caixa-dagua',m+246,g-2);P(c,'n-poste-trafo',m-392,g);P(c,'x-casa-vila',m-360,g);P(c,'x-casa-varanda',m-252,g);P(c,'x-lanchonete',m-121,g);P(c,'n-peixaria',m+132,g);P(c,'x-casa-vila',m+300,g);
  c.strokeStyle='#1c2226';c.beginPath();c.moveTo(m-380,g-82.5);c.quadraticCurveTo(m-255,g-62,m-132,g-82.5);c.stroke();P(c,'n-poste',m-143,g+2);P(c,'n-poste',m+270,g+2);
- const treme=ch.bal>t?round(sin(t*34)*2):round(sin(t*(1+n*4))*.6);{const i=I['x-manga'];for(let y=0;y<112;y+=4)c.drawImage(i,0,y,126,4,m+1+round(treme*(1-y/112)),g+2-112+y,126,4)}
+ const treme=ch.bal>t?round(sin(t*34)*2):round(sin(t*(1+n*4))*.6);{const i=I['x-manga'],w=i.width,h=i.height;for(let y=0;y<h;y+=4)c.drawImage(i,0,y,w,4,m+1+round(treme*(1-y/h)),g+2-h+y,w,4)}
  P(c,'x-banca',m-64,g+13);P(c,'x-mesa',m+142,g+16);P(c,'n-orelhao-azul',m-160,g+12);P(c,'x-carrinho',m-226,g+14);
  // a rua se vira: devagar no sol, correndo na chuva
  ch.x=(ch.x||0)+dt*(14+ch0*44);const L=W+120;[['v-cida',0,1],['v-zeca',150,0],['v-dona_rosa',270,1],['v-jaci',90,0]].forEach(([s,o,d],i)=>{const x=((ch.x*(1+i*.13)+o)%L+L)%L-40,X=d?x:W-x;sombra(c,X+3,g+16+i*2,14);S(c,s,d?3:2,t*(5+ch0*6)+i,X,g+16+i*2)});
