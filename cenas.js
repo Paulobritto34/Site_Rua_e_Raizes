@@ -50,9 +50,9 @@ const hist=[(c,t)=>{const i=I.viseu;c.drawImage(i,0,0);for(let y=92;y<180;y++){c
   for(let k=0;k<4;k++)guara(c,(t*15+k*12)%420-50,28+k%2*7+sin(t+k)*2,t*5+k)},
  (c,t)=>{c.drawImage(I.casa,0,0);po(c,t,[118,66],[-70,70],34);const f=round(sin(t*1.5));c.drawImage(I.casa,240,36,80,42,240,36+f,80,42)},
  (c,t)=>{c.drawImage(I.bilhete,0,0);po(c,t,[20,0],[60,150],46)},
- (c,t)=>{const i=I.viagem;c.drawImage(i,0,0);const b=t*7%4<1?1:0;if(b)c.drawImage(i,170,76,110,38,170,75,110,38);
+ (c,t)=>{const i=I.viagem;c.drawImage(i,0,0);const b=t*7%4<1?1:0;if(b)c.drawImage(i,168,64,116,48,168,63,116,48);
   for(let k=0;k<5;k++){const x=((k*90-t*(6+k))%450+450)%450-90;c.fillStyle='#e8c9a026';c.fillRect(floor(x),62+k*6,90,5);c.fillRect(floor(x)+14,59+k*6,50,3)}
-  for(let k=0;k<8;k++){const f=(t*.9+k/8)%1;c.fillStyle=`rgba(230,180,130,${.5*(1-f)})`;c.fillRect(floor(168-f*46),floor(112-f*9+sorte(k)*4),3+f*4,2+f*3)}
+  for(let k=0;k<8;k++){const f=(t*.9+k/8)%1;c.fillStyle=`rgba(230,180,130,${.5*(1-f)})`;c.fillRect(floor(168-f*46),floor(107-f*9+sorte(k)*4),3+f*4,2+f*3)}
   for(let k=0;k<14;k++){const f=(t*.16+sorte(k+40))%1;R(c,k%2?'#f3b6a0':'#e88f86',330-f*380,sorte(k)*90+f*70,2,1)}}];
 function po(c,t,a,l,n){for(let k=0;k<n;k++){const f=(t*.05+sorte(k))%1,x=a[0]+sorte(k+7)*150+l[0]*f,y=a[1]+sorte(k+3)*90+(1-f)*24-12+sin(t*.7+k)*4,b=sin(f*PI)*(.5+.5*sin(t*1.7+k*2));c.fillStyle=`rgba(255,214,140,${lim(b)})`;c.fillRect(floor(x),floor(y),k%6?1:2,k%6?1:2)}}
 const B=[0,32,8,40,2,34,10,42,48,16,56,24,50,18,58,26,12,44,4,36,14,46,6,38,60,28,52,20,62,30,54,22,3,35,11,43,1,33,9,41,51,19,59,27,49,17,57,25,15,47,7,39,13,45,5,37,63,31,55,23,61,29,53,21];
