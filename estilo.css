@@ -42,7 +42,7 @@ a.botao:hover{filter:brightness(1.18)}
 .topo button:hover{background:var(--sol)}
 .rolo{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--sol) transparent;padding-bottom:14px}
 .rolo figure{margin:0;flex:0 0 min(86%,900px);scroll-snap-align:start}
-.rolo img{width:100%;aspect-ratio:16/9}
+.rolo img{width:100%;aspect-ratio:16/9;object-fit:cover}
 
 
 .lado{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px)}
