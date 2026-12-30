@@ -1,23 +1,26 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
-<title>Rua & Raízes</title>
+<title>Rua & Raízes · RPG paraense em pixel art</title>
 <meta name="claude:search" content="Site de apresentação do jogo Rua & Raízes, um RPG brasileiro em pixel art sobre a vida na cidade e no campo, no Pará. Mostra a história, o clima paraense (chuva da tarde, açaí, frutas, rio e mangue, festas, lendas, jeito de falar), o mundo, os personagens e telas do jogo. Landing page, teaser, página do jogo.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&family=Tiny5&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700&family=Tiny5&display=swap">
 <link rel="stylesheet" href="estilo.css">
 <script>if(!matchMedia("(prefers-reduced-motion:reduce)").matches)document.documentElement.classList.add("js")</script></head><body>
 
-<nav><div class="miolo"><a href="#novidades">Novidades</a><a href="#historia">História</a><a href="#para">O Pará</a><a href="#jogo">O jogo</a><a href="#mundo">Mundo</a><a href="#gente">Personagens</a><a href="#telas">Telas</a><button id="pausa" type="button" aria-pressed="false">Pausar<span> animações</span></button></div></nav>
+<nav><div class="miolo"><a class="marca-nav" href="#capa" aria-label="Início"><img src="img/marca.webp" alt=""></a><a href="#novidades">Novidades</a><a href="#historia">História</a><a href="#para">O Pará</a><a href="#jogo">O jogo</a><a href="#mundo">Mundo</a><a href="#gente">Personagens</a><a href="#telas">Telas</a><button id="pausa" type="button" aria-pressed="false">Pausar<span> animações</span></button></div></nav>
 
-<header class="capa" id="capa"><div class="palco" role="img" aria-label="Orla de uma cidade paraense ao entardecer, com casario antigo, trapiche, canoa, açaizeiro e mangue"><i class="nuvens"></i><img class="frente" src="img/o-frente.webp" alt=""><img class="canoa" src="img/o-canoa.webp" alt=""><canvas data-cena="orla"></canvas></div><i class="tarde"></i>
+<header class="capa" id="capa"><img class="arte" src="img/capa-arte.png" alt="O protagonista e o gato sentados num trapiche, olhando uma vila de palafitas e uma igreja ao pôr do sol"><i class="tarde"></i>
 <div class="texto"><h1><img src="img/marca.webp" alt="Rua & Raízes"></h1>
-<div><p>Um RPG brasileiro em pixel art, com chuva da tarde, cheiro de tacacá e barco no trapiche. Você chega a uma cidade grande do Pará com um gato, uma bolsa e uma semente. O resto é você quem planta.</p>
-<div class="acoes"><a class="botao" href="#para">Conhecer esse Pará</a><a class="leve" href="#telas">Ver as telas</a></div></div></div></header>
+<p class="selo">Em desenvolvimento · PC e celular</p>
+<p>Um RPG brasileiro em pixel art, com chuva da tarde, cheiro de tacacá e barco no trapiche. Você chega a uma cidade grande do Pará com um gato, uma bolsa e uma semente. O resto é você quem planta.</p>
+<div class="acoes"><a class="botao" href="#novidades">Ver as novidades</a><a class="botao claro" href="#telas">Ver as telas</a></div></div>
+<i class="tabuas" aria-hidden="true"></i></header>
 
 <main>
 <section class="faixa novidades" id="novidades"><div class="miolo">
+<span class="rotulo">Diário do desenvolvimento</span>
 <h2>Novidades</h2>
-<p>O diário do desenvolvimento. Todo dia entra uma notícia nova aqui em cima.</p>
+<p>O que mudou no jogo, dia a dia. A notícia mais nova fica sempre em cima.</p>
 <ol class="diario">
 <!-- NOVA ENTRADA: copie um <li> inteiro, cole logo abaixo desta linha e troque data, título, texto e imagem. A mais nova fica sempre em cima. -->
 <li><article><img src="img/g-inicio.png" alt="Tela de início com o nome Rua & Raízes, botões de madeira e o protagonista com o gato num trapiche, olhando a vila ao pôr do sol" loading="lazy"><div><time datetime="2026-12-30">30 de dezembro</time><h3>Tela de início nova e jogo por toque no celular</h3><ul>
@@ -78,10 +81,10 @@
 <li>O jornal sai da bolsa e voa até a porta, e a bolsa mostra quantos faltam.</li>
 <li>O sítio do Seu Benedito foi refeito, com os bois andando pelo pasto.</li>
 </ul></div></article></li>
-</ol></div></section>
+</ol><button class="mais" id="mais" type="button" hidden>Ver as novidades antigas</button></div></section>
 
 <section class="historia" id="historia"><div class="fixo"><canvas data-cena="historia" aria-hidden="true"></canvas><div class="abre">
-<h2>Tudo começa em Viseu</h2>
+<span class="rotulo">A história</span><h2>Tudo começa em Viseu</h2>
 <p>Um jovem do interior do Pará perde a mãe, que cuidava de tudo. Sem parentes por perto, ele junta o que cabe numa bolsa e parte.</p></div>
 <div class="quadros">
 <figure><img src="img/viseu.png" alt="Casa de madeira à beira do rio, ao entardecer, com palmeiras e uma canoa"><figcaption>Viseu, quase na divisa com o Maranhão. Uma casa de madeira, um rio e uma canoa.</figcaption></figure>
@@ -114,16 +117,24 @@
 <section class="faixa fala" id="fala"><canvas class="carapana" width="9" height="8" aria-hidden="true"></canvas><div class="miolo"><h2>Fala daqui</h2><dl><div><dt>Égua!</dt><dd>Serve para susto, alegria, raiva e tudo que couber no meio.</dd></div><div><dt>Pai d’égua</dt><dd>Bom demais. O maior elogio que alguém pode receber.</dd></div><div><dt>Pavulagem</dt><dd>Quando a pessoa está se achando. Galinha também conta.</dd></div><div><dt>Piqueno</dt><dd>Pequeno, com carinho. O gato vai ouvir muito isso.</dd></div><div><dt>Tá lavado!</dt><dd>Ensopado, de suor ou de chuva. Às vezes dos dois.</dd></div><div><dt>Carapanã</dt><dd>O mosquito que sabe onde você mora.</dd></div></dl></div></section>
 </div>
 
-<section class="faixa espera" id="jogo"><div class="miolo"><div class="lado"><div><h2>Um lugar para viver, no seu ritmo</h2></div><div><p>Rua & Raízes é um RPG de vida em mundo aberto, para PC. Plante, pesque, trabalhe, crie seus bichos, faça amigos e caia na festa. Siga a história ou deixe para amanhã.</p><p>O que tem depois da ponte, a gente prefere que você descubra jogando.</p></div></div>
+<section class="faixa espera" id="jogo"><div class="miolo"><span class="rotulo">O jogo hoje</span><div class="lado"><div><h2>Um lugar para viver, no seu ritmo</h2></div><div><p>Rua & Raízes é um RPG de vida em mundo aberto, para PC e celular. Plante, pesque, trabalhe, crie seus bichos, faça amigos e caia na festa. Siga a história ou deixe para amanhã.</p><p>O que tem depois da ponte, a gente prefere que você descubra jogando.</p></div></div>
+<ul class="recursos">
+<li><img src="img/g-rua-da-banca.png" alt="" loading="lazy"><h3>Duas trilhas, três finais</h3><p>Cidade ou campo. A história já vai do começo aos créditos, ainda em teste.</p></li>
+<li><img src="img/g-roca.png" alt="" loading="lazy"><h3>Roça e pomar</h3><p>21 plantas de canteiro e 11 frutíferas que dão fruta de novo.</p></li>
+<li><img src="img/g-barcos.png" alt="" loading="lazy"><h3>Rio e mangue</h3><p>Canoa e rabeta no trapiche, pesca de tarrafa e caranguejo na maré baixa.</p></li>
+<li><img src="img/g-gruta.png" alt="" loading="lazy"><h3>A Gruta</h3><p>Pedra para minerar, e quartzo e ametista lá no fundo.</p></li>
+<li><img src="img/g-pasto.png" alt="" loading="lazy"><h3>Bichos</h3><p>Galinhas, bois no pasto, boto no rio limpo e o gato que veio junto.</p></li>
+<li><img src="img/g-toque.png" alt="" loading="lazy"><h3>PC e celular</h3><p>No celular, tudo por toque. A versão para Android está em teste.</p></li>
+</ul>
 </div><canvas class="pasto" data-cena="bichos" role="img" aria-label="Codorna, galinha, pato, cabra, porco, ovelha, vaca e búfalo soltos no pasto"></canvas></section>
 
-<section id="mundo" aria-label="O mundo"><div class="faixa"><div class="miolo"><h2>Um mundo que vai da cidade ao mar</h2><p>Suba na bicicleta e continue rolando a página. O gato vai na cestinha.</p></div></div>
+<section id="mundo" aria-label="O mundo"><div class="faixa"><div class="miolo"><span class="rotulo">O mapa</span><h2>Um mundo que vai da cidade ao mar</h2><p>Suba na bicicleta e continue rolando a página. O gato vai na cestinha.</p></div></div>
 <div class="viagem"><div class="fixo"><canvas data-cena="mundo" role="img" aria-label="Passeio de bicicleta pela cidade, pelo campo, pela mata, pela beira do rio e pelo cais"></canvas>
 <ol class="placas"><li><b>Cidade</b><span>Buzina, feira e vizinho na calçada.</span></li><li><b>Campo</b><span>Terra batida, curral e sombra de mangueira.</span></li><li><b>Mata</b><span>Samaúmas e silêncio demais.</span></li><li><b>Beira do rio</b><span>Palafita, açaí e lama no pé.</span></li><li><b>Cais</b><span>De onde saem os barcos.</span></li></ol></div></div></section>
 
-<section class="faixa gente" id="gente"><div class="miolo"><h2>Quem você encontra</h2>
+<section class="faixa gente" id="gente"><div class="miolo"><span class="rotulo">Personagens</span><h2>Quem você encontra</h2>
 <div class="elenco">
-<div><img src="img/protagonista.png" alt=""><span><h3>Você</h3><p>Recém-chegado de Viseu. O nome quem escolhe é o jogador.</p></span></div>
+<div><img src="img/protagonista.png" alt=""><span><h3>Você</h3><p>Recém-chegado de Viseu, com um gato, uma bolsa e uma semente.</p></span></div>
 <div><img src="img/toninho.png" alt=""><span><h3>Toninho</h3><p>Motorista do ônibus. Sabe todas as fofocas da estrada.</p></span></div>
 <div><img src="img/lucia.png" alt=""><span><h3>Dona Lúcia</h3><p>Coordena o centro comunitário e acolhe quem chega sem nada.</p></span></div>
 <div><img src="img/arlindo.png" alt=""><span><h3>Seu Arlindo</h3><p>Dono da banca. Bravo, pontual e sem perdão para jornal molhado.</p></span></div>
@@ -136,7 +147,7 @@
 <section class="gato"><canvas data-cena="gato" role="img" aria-label="Gato laranja sentado ao sol, no chão de madeira"></canvas><div><h2>O gato veio junto</h2><p>Ele era da sua mãe e viajou dentro da bolsa. O nome também é você quem dá.</p><p>Ele não fala nada, mas repara em tudo. Principalmente nas suas escolhas.</p></div></section>
 
 <section class="faixa telas" id="telas"><div class="miolo">
-<div class="topo"><h2>Telas do desenvolvimento</h2><div><button id="ant" aria-label="Tela anterior">&lt;</button> <button id="prox" aria-label="Próxima tela">&gt;</button></div></div>
+<div class="topo"><div><span class="rotulo">Galeria</span><h2>Telas do desenvolvimento</h2></div><div><button id="ant" aria-label="Tela anterior">&lt;</button> <button id="prox" aria-label="Próxima tela">&gt;</button></div></div>
 <div class="rolo" id="rolo" tabindex="0" role="region" aria-label="Galeria de telas do jogo">
 <figure><img src="img/g-inicio.png" alt="Tela de início com o protagonista e o gato num trapiche, olhando a vila ao pôr do sol" loading="lazy"><figcaption>A tela de início nova.</figcaption></figure>
 <figure><img src="img/g-toque.png" alt="Jogo no celular, com aviso de toque no chão para andar e toque na pessoa para usar" loading="lazy"><figcaption>No celular, tudo por toque.</figcaption></figure>
@@ -166,6 +177,7 @@
 </div></div></section>
 
 </main>
-<footer><canvas class="fim" data-cena="fim" aria-hidden="true"></canvas><div class="miolo"><img src="img/marca.webp" alt="Rua & Raízes"><p>Jogo independente brasileiro, inspirado no Pará e ainda em desenvolvimento.<br>© 2026 Rua & Raízes. Todos os direitos reservados.</p></div></footer>
+<footer><canvas class="fim" data-cena="fim" aria-hidden="true"></canvas><div class="miolo"><img src="img/marca.webp" alt="Rua & Raízes"><p>Jogo independente brasileiro, feito por um desenvolvedor por esporte, inspirado no Pará e ainda em desenvolvimento.<br>© 2026 Rua & Raízes. Todos os direitos reservados.</p></div></footer>
 
-<script src="cenas.js"></script></body></html>
+<script src="cenas.js"></script>
+<script>{const d=document.querySelector('.diario'),b=document.getElementById('mais'),n=d.children.length;if(n>3&&document.documentElement.classList.contains('js')){b.hidden=false;b.textContent='Ver as novidades antigas ('+(n-3)+')';b.onclick=()=>{d.classList.add('tudo');b.remove()}}else d.classList.add('tudo')}</script></body></html>
