@@ -46,20 +46,20 @@ D.orla={fixo:[543,181],pinta(c,t,W,H){c.clearRect(0,0,W,H);
 /* ---- história ---- */
 const hist=[(c,t)=>{c.drawImage(I['h-viseu'],0,0);po(c,t,[40,40],[60,-40],30);
   for(let k=0;k<4;k++)guara(c,(t*15+k*12)%420-50,14+k%2*7+sin(t+k)*2,t*5+k)},
- (c,t)=>{c.drawImage(I['h-sonho'],0,0);const f=.55+.25*sin(t*7)+.1*sin(t*13.7);const g=c.createRadialGradient(177,128,2,177,128,70);g.addColorStop(0,`rgba(255,200,110,${.32*f})`);g.addColorStop(1,'rgba(255,200,110,0)');c.fillStyle=g;c.fillRect(100,50,160,130);po(c,t,[130,60],[40,-50],20)},
+ (c,t)=>{c.drawImage(I['h-sonho'],0,0);const f=.55+.25*sin(t*7)+.1*sin(t*13.7);const g=c.createRadialGradient(206,149,2,206,149,80);g.addColorStop(0,`rgba(255,200,110,${.32*f})`);g.addColorStop(1,'rgba(255,200,110,0)');c.fillStyle=g;c.fillRect(110,60,200,150);po(c,t,[150,70],[40,-50],20)},
  (c,t)=>{c.drawImage(I['h-casa'],0,0);po(c,t,[230,20],[-90,90],34)},
  (c,t)=>{c.drawImage(I['h-bilhete'],0,0);po(c,t,[20,0],[60,150],40)},
  (c,t)=>{c.drawImage(I['h-partida'],0,0);c.fillStyle='rgba(255,230,170,.08)';c.fillRect(0,0,160,180);po(c,t,[0,20],[-40,40],24)},
  (c,t)=>{c.drawImage(I['h-onibus'],0,0);
-  for(let k=0;k<10;k++){const f=(t*.9+k/10)%1;c.fillStyle=`rgba(230,190,140,${.55*(1-f)})`;c.fillRect(floor(300+f*40),floor(168-f*14+sorte(k)*5),3+f*6,2+f*4)}
+  for(let k=0;k<10;k++){const f=(t*.9+k/10)%1;c.fillStyle=`rgba(230,190,140,${.55*(1-f)})`;c.fillRect(floor(350+f*40),floor(196-f*14+sorte(k)*5),3+f*6,2+f*4)}
   for(let k=0;k<12;k++){const f=(t*.16+sorte(k+40))%1;R(c,k%2?'#f3b6a0':'#e88f86',330-f*380,20+sorte(k)*50+f*35,2,1)}}];
 function po(c,t,a,l,n){for(let k=0;k<n;k++){const f=(t*.05+sorte(k))%1,x=a[0]+sorte(k+7)*150+l[0]*f,y=a[1]+sorte(k+3)*90+(1-f)*24-12+sin(t*.7+k)*4,b=sin(f*PI)*(.5+.5*sin(t*1.7+k*2));c.fillStyle=`rgba(255,214,140,${lim(b)})`;c.fillRect(floor(x),floor(y),k%6?1:2,k%6?1:2)}}
 const B=[0,32,8,40,2,34,10,42,48,16,56,24,50,18,58,26,12,44,4,36,14,46,6,38,60,28,52,20,62,30,54,22,3,35,11,43,1,33,9,41,51,19,59,27,49,17,57,25,15,47,7,39,13,45,5,37,63,31,55,23,61,29,53,21];
-const aux=document.createElement('canvas');aux.width=320;aux.height=180;const ax=aux.getContext('2d');
-D.historia={fixo:[320,180],pinta(c,t,W,H,dt,e){const N=hist.length,p=avanco($('#historia'))*(N+.6)-.6,i=lim(floor(p),0,N-1),f=p<0?0:suave((p-i-.62)/.38);hist[i](c,t);
- if(f>0&&i<N-1){hist[i+1](ax,t);for(let y=0;y<45;y++)for(let x=0;x<80;x++)if(B[(y%8)*8+x%8]/64+(.0)<f*1.02)c.drawImage(aux,x*4,y*4,4,4,x*4,y*4,4,4)}
+const aux=document.createElement('canvas');aux.width=372;aux.height=210;const ax=aux.getContext('2d');
+D.historia={fixo:[372,210],pinta(c,t,W,H,dt,e){const N=hist.length,p=avanco($('#historia'))*(N+.6)-.6,i=lim(floor(p),0,N-1),f=p<0?0:suave((p-i-.62)/.38);hist[i](c,t);
+ if(f>0&&i<N-1){hist[i+1](ax,t);for(let y=0;y<53;y++)for(let x=0;x<93;x++)if(B[(y%8)*8+x%8]/64+(.0)<f*1.02)c.drawImage(aux,x*4,y*4,4,4,x*4,y*4,4,4)}
  const q=p<-.12?-1:p-i>.78&&i<N-1?i+1:i;if(e.q!==q){e.q=q;$('.abre').classList.toggle('vez',q<0);$$('.quadros figcaption').forEach((g,k)=>g.classList.toggle('vez',k==q))}}};
-D.gato={fixo:[320,180],pinta(c,t){hist[2](c,t)}};
+D.gato={fixo:[372,210],pinta(c,t){hist[2](c,t)}};
 
 /* ---- trilhas ---- */
 const rua=[['x-casa-vila',0],['n-poste',112],['x-casa-varanda',150],['n-orelhao-azul',286],['x-lanchonete',316],['x-banca',444],['x-casa-vila',502],['n-poste-trafo',612]];rua.splice(6,1,['k-tabua-verde',502]);
