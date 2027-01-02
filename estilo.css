@@ -401,3 +401,4 @@ html.ab-aberta,html.ab-aberta body{overflow:hidden}
 .rolo img,.diario img,.marca-nav img,.ab-marca{image-rendering:auto}
 .gato canvas{image-rendering:auto;object-position:88% 30%}
 img[src$="g-inicio.png"]{aspect-ratio:800/360}
+img[src$="g-campinho.gif"]{aspect-ratio:520/240}
