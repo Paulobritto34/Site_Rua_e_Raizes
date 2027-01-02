@@ -331,8 +331,8 @@ main section:not(.chuva):not(.ribeira) h2{margin-bottom:34px}
 .diario .andamento b{display:inline-block;margin-right:6px;padding:2px 8px;border-radius:5px;background:var(--friso-am);color:#3a1a0a;font:400 14px/1.4 Tiny5,Nunito,sans-serif}
 .recursos li{padding-top:10px}
 .recursos h3{font:400 21px/1.2 var(--letra);color:var(--friso-az)}
-.rolo figure{border-top:10px solid transparent;border-image:linear-gradient(var(--friso-az) 0 4px,var(--friso-am) 4px 6px,var(--friso-vd) 6px 10px) 10 0 0 0 / 10px 0 0 0}
-.rolo figure{border-left:4px solid var(--madeira2);border-right:4px solid var(--madeira2);border-bottom:4px solid var(--madeira2)}
+.rolo figure{padding-top:20px}
+.rolo figure::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:linear-gradient(var(--friso-az) 0 4px,var(--friso-am) 4px 6px,var(--friso-vd) 6px 10px);border-radius:6px 6px 0 0}
 .mais{font-family:var(--letra);font-weight:400}
 @media(max-width:600px){main section:not(.chuva):not(.ribeira) h2{display:block}}
 main .rotulo{display:block;width:max-content;max-width:100%}
