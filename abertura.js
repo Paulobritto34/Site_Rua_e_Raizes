@@ -35,7 +35,7 @@
       {x:X0,y:Y0,w:W,h:7,tipo:"trave",vx:0,vy:0,a:0,va:0,solta:false},{x:X0,y:Y0+H-7,w:W,h:7,tipo:"trave",vx:0,vy:0,a:0,va:0,solta:false}];
     var pecas=tabuas.concat(moldura);
     var rachas=[], lascas=[], golpes=0, tremor=0, fim=false, tFim=0, broto=0;
-    var pic={a:-1.1,alvo:-1.1,px:150,py:26};
+    var REPOUSO=.18,BATIDA=-1.0,pic={a:REPOUSO,alvo:REPOUSO,px:170,py:48};
 
     function desenhaTabua(p){
       r(0,0,p.w,p.h,C.escuro); r(1,1,p.w-2,p.h-2,C.casco); r(1,p.h-4,p.w-2,3,C.casco2);
@@ -82,7 +82,7 @@
       var dt=Math.min(.05,(agora-ult)/1000); ult=agora;
       if(tremor>0)tremor-=dt;
       pic.a+=(pic.alvo-pic.a)*Math.min(1,dt*28);
-      if(pic.alvo>-1&&Math.abs(pic.a-pic.alvo)<.05)pic.alvo=-1.1;
+      if(pic.alvo===BATIDA&&Math.abs(pic.a-pic.alvo)<.06)pic.alvo=REPOUSO;
       lascas.forEach(function(l){l.vy+=260*dt;l.x+=l.vx*dt;l.y+=l.vy*dt});
       lascas=lascas.filter(function(l){return l.y<tela.height+6});
       if(fim){
@@ -103,7 +103,7 @@
     }
     function golpe(){
       if(fim)return;
-      golpes++; pic.alvo=.35; tremor=.16; racha(); racha(); lasca(8,false);
+      golpes++; pic.alvo=BATIDA; tremor=.16; racha(); racha(); lasca(8,false);
       pips.forEach(function(s,k){s.classList.toggle("feito",k<golpes)});
       if(navigator.vibrate)try{navigator.vibrate(18)}catch(e){}
       if(golpes>=PRECISA||calmo)quebra(); else dica.textContent=["Mais forte!","Tá rachando...","Só mais uma!"][golpes-1]||dica.textContent;
