@@ -336,3 +336,20 @@ main section:not(.chuva):not(.ribeira) h2{margin-bottom:34px}
 .mais{font-family:var(--letra);font-weight:400}
 @media(max-width:600px){main section:not(.chuva):not(.ribeira) h2{display:block}}
 main .rotulo{display:block;width:max-content;max-width:100%}
+/* ABERTURA (02/01): caixote para quebrar na primeira visita */
+html.ab-aberta,html.ab-aberta body{overflow:hidden}
+#abertura{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:radial-gradient(ellipse at 50% 60%,#0000 0,#0b1410e6 70%),url(img/capa-arte.png) center/cover,#13221c;transition:opacity .6s,transform .6s}
+#abertura::before{content:"";position:absolute;inset:0;background:#0d1a14b8;backdrop-filter:blur(2px)}
+#abertura.ab-some{opacity:0;transform:scale(1.04);pointer-events:none}
+.ab-miolo{position:relative;display:grid;justify-items:center;gap:10px;text-align:center;width:min(560px,100%)}
+.ab-marca{width:min(300px,62vw);height:auto;filter:drop-shadow(0 5px 0 #0008)}
+.ab-tela{width:min(480px,92vw);aspect-ratio:4/3;image-rendering:pixelated;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.ab-dica{margin:0;font:400 clamp(18px,2.4vw,24px)/1.2 var(--letra);color:#fff1d6;text-shadow:0 3px 0 #3a1a0a}
+.ab-golpes{display:flex;gap:8px;margin:0}
+.ab-golpes span{width:16px;height:16px;border:2px solid #3a1a0a;border-radius:3px;background:#f4ecd6;box-shadow:0 2px 0 #0007}
+.ab-golpes span.feito{background:#e0b03a}
+.ab-bater{margin-top:4px;min-height:48px;padding:0 20px;border:3px solid #3a1a0a;border-radius:8px;background:#b8412f;color:#fff1d6;font:700 18px var(--titulo);box-shadow:0 4px 0 #24100a;cursor:pointer}
+.ab-bater:disabled{opacity:.6}
+.ab-pular{position:absolute;z-index:2;top:16px;right:16px;min-height:44px;padding:0 18px;border:2px solid #f6ead0aa;border-radius:8px;background:#0d1a14cc;color:#f6ead0;font:700 16px var(--titulo);cursor:pointer}
+.ab-pular:hover,.ab-bater:hover{filter:brightness(1.1)}
+.rever{margin-top:10px;padding:0;border:0;background:none;color:#f3e2c0;font:600 14px Nunito,sans-serif;text-decoration:underline;cursor:pointer}
