@@ -13,7 +13,7 @@
     caixa.id="abertura"; caixa.setAttribute("role","dialog"); caixa.setAttribute("aria-modal","true"); caixa.setAttribute("aria-label","Abertura do site: quebre o caixote para entrar");
     caixa.innerHTML='<button type="button" class="ab-pular">Pular</button>'+
       '<div class="ab-miolo"><img class="ab-marca" src="img/marca.webp" alt="Rua & Raízes">'+
-      '<canvas class="ab-tela" width="192" height="144" aria-hidden="true"></canvas>'+
+      '<canvas class="ab-tela" width="576" height="432" aria-hidden="true"></canvas>'+
       '<p class="ab-dica">Toque no caixote para quebrar com a picareta</p>'+
       '<p class="ab-golpes" aria-live="polite"><span></span><span></span><span></span><span></span></p>'+
       '<button type="button" class="ab-bater">Bater com a picareta</button></div>';
@@ -63,7 +63,7 @@
       if(b>.5){r(cx-9,base-h+2,8,4,C.broto);r(cx-9,base-h+5,8,1,C.broto2);r(cx+1,base-h-1,8,4,C.broto);r(cx+1,base-h+2,8,1,C.broto2)}
     }
     function quadro(t){
-      ctx.clearRect(0,0,tela.width,tela.height);
+      ctx.setTransform(1,0,0,1,0,0); ctx.clearRect(0,0,tela.width,tela.height); ctx.setTransform(3,0,0,3,0,0);
       var dx=tremor>0?(Math.random()*4-2):0, dy=tremor>0?(Math.random()*2-1):0;
       // sombra no chão
       r(X0-6,Y0+H+2,W+12,5,"#00000055");
@@ -84,7 +84,7 @@
       pic.a+=(pic.alvo-pic.a)*Math.min(1,dt*28);
       if(pic.alvo===BATIDA&&Math.abs(pic.a-pic.alvo)<.06)pic.alvo=REPOUSO;
       lascas.forEach(function(l){l.vy+=260*dt;l.x+=l.vx*dt;l.y+=l.vy*dt});
-      lascas=lascas.filter(function(l){return l.y<tela.height+6});
+      lascas=lascas.filter(function(l){return l.y<150});
       if(fim){
         pecas.forEach(function(p){p.vy+=320*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.a+=p.va*dt});
         broto+=dt*1.4;
