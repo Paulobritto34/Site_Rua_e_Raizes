@@ -400,3 +400,4 @@ html.ab-aberta,html.ab-aberta body{overflow:hidden}
 /* fotos do jogo suaves quando mudam de tamanho (as capturas não são pixel inteiro) */
 .rolo img,.diario img,.marca-nav img,.ab-marca{image-rendering:auto}
 .gato canvas{image-rendering:auto;object-position:88% 30%}
+img[src$="g-inicio.png"]{aspect-ratio:800/360}
