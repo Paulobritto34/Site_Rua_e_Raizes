@@ -383,3 +383,20 @@ html.ab-aberta,html.ab-aberta body{overflow:hidden}
 .placa-nova[hidden]{display:none}
 /* História no celular (02/01): a tela nova aparece inteira, com o texto embaixo */
 @media(max-width:600px){.js .historia canvas{height:auto;aspect-ratio:372/210}.js .historia .fixo::after{inset:calc(56.5vw - 40px) 0 0}.js .abre,.js .historia figcaption{top:calc(56.5vw + 22px)}}
+/* HISTÓRIA (02/01, noite): as telas da intro ficam em molduras, no tamanho delas, sem esticar na tela toda */
+.js .historia{height:auto}
+.js .historia .fixo{position:static;height:auto;padding:clamp(48px,7vw,96px) max(5vw,16px);overflow:visible}
+.js .historia canvas{display:none}
+.js .historia .fixo::after{content:none}
+.js .historia img{position:static;width:100%;height:auto;opacity:1}
+.js .abre,.js .historia figcaption{position:static;opacity:1;transform:none;max-width:none;transition:none}
+.historia .quadros{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1240px;counter-reset:quadro}
+.historia .quadros figure{counter-increment:quadro;padding:10px 10px 14px;border:3px solid #3a1a0a;border-radius:8px;background:linear-gradient(var(--casco),var(--casco2));box-shadow:0 5px 0 #24100a}
+.historia .quadros img{display:block;max-width:744px;margin:0 auto;aspect-ratio:372/210;object-fit:cover;border:2px solid #3a1a0a;border-radius:4px;image-rendering:auto}
+.js .historia figcaption,.historia figcaption{margin-top:10px;color:#3a1a0a;font:500 clamp(16px,1.25vw,18px)/1.45 Nunito,sans-serif}
+.historia figcaption::before{content:counter(quadro) " de 6";display:block;margin-bottom:3px;font:400 13px/1.3 Tiny5,Nunito,sans-serif;color:var(--friso-vm)}
+@media(max-width:1000px){.historia .quadros{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.historia .quadros{grid-template-columns:minmax(0,1fr)}}
+/* fotos do jogo suaves quando mudam de tamanho (as capturas não são pixel inteiro) */
+.rolo img,.diario img,.marca-nav img,.ab-marca{image-rendering:auto}
+.gato canvas{image-rendering:auto;object-position:88% 30%}
