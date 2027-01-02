@@ -381,3 +381,5 @@ html.ab-aberta,html.ab-aberta body{overflow:hidden}
 @keyframes balanca-placa{0%,100%{transform:rotate(-1.2deg)}50%{transform:rotate(1.2deg)}}
 @media(prefers-reduced-motion:reduce){.js .placa-nova{animation:none}}
 .placa-nova[hidden]{display:none}
+/* História no celular (02/01): a tela nova aparece inteira, com o texto embaixo */
+@media(max-width:600px){.js .historia canvas{height:auto;aspect-ratio:372/210}.js .historia .fixo::after{inset:calc(56.5vw - 40px) 0 0}.js .abre,.js .historia figcaption{top:calc(56.5vw + 22px)}}
