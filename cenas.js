@@ -10,7 +10,7 @@ const mix=(a,b,t)=>{const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));a=p(a
 const I={},arte=`andar capivara s-galinha s-pato s-onca s-bufalo s-vaca s-cabra s-ovelha s-porco s-codorna s-peixes s-cultivos s-caramelo s-bike s-regador
 v-bia v-cida v-zeca v-dona_rosa v-pescador v-jaci v-benedito v-lotacao v-moto v-barco v-canoa n-caramelo-sentado n-caramelo-deitado n-orelhao-azul n-orelhao-amarelo
 n-trovao n-peixaria n-palafita-madeira n-palafita-teal n-palafita-ocre n-poste n-poste-trafo n-varal n-balanco n-gato x-casa-vila x-casa-varanda x-lanchonete x-manga x-banca
-x-carrinho x-mesa x-mangue x-guara x-trapiche x-paneiro x-cesto x-samauma x-castanheira x-buriti x-acai x-bacuri x-pupunha x-cupuacu x-palafita-terra b-coruja c-manga viseu casa bilhete viagem k-tabua-verde k-caixa-dagua`.split(/\s+/);
+x-carrinho x-mesa x-mangue x-guara x-trapiche x-paneiro x-cesto x-samauma x-castanheira x-buriti x-acai x-bacuri x-pupunha x-cupuacu x-palafita-terra b-coruja c-manga h-viseu h-sonho h-casa h-bilhete h-partida h-onibus k-tabua-verde k-caixa-dagua`.split(/\s+/);
 const carga=Promise.all(arte.map(n=>new Promise(ok=>{const i=I[n]=new Image;i.onload=i.onerror=ok;i.src=`img/${n}.png`})));
 
 const R=(c,cor,x,y,w,h)=>{c.fillStyle=cor;c.fillRect(floor(x),floor(y),ceil(w),ceil(h))};
@@ -44,22 +44,21 @@ D.orla={fixo:[543,181],pinta(c,t,W,H){c.clearRect(0,0,W,H);
 }};
 
 /* ---- história ---- */
-const hist=[(c,t)=>{const i=I.viseu;c.drawImage(i,0,0);for(let y=92;y<180;y++){const w=y<118?100:y<135?155:170,o=round(sin(y*.55+t*2.4)*(y>120?1.4:.8));c.drawImage(i,4,y,w,1,4+o,y,w,1)}
-  for(let k=0;k<16;k++){const f=(t*.35+sorte(k))%1;if(f<.5)R(c,'#ffd08a',70+sorte(k+9)*55,95+sorte(k+4)*60,2+f*8,1)}
-  for(let k=0;k<16;k++){const f=(t*.09+sorte(k+40))%1;R(c,k%2?'#f3b6a0':'#e88f86',318-f*150-sorte(k)*60+sin(t*1.6+k)*7,20+f*150,2,k%3?1:2)}
-  for(let k=0;k<4;k++)guara(c,(t*15+k*12)%420-50,28+k%2*7+sin(t+k)*2,t*5+k)},
- (c,t)=>{c.drawImage(I.casa,0,0);po(c,t,[118,66],[-70,70],34);const f=round(sin(t*1.5));c.drawImage(I.casa,240,36,80,42,240,36+f,80,42)},
- (c,t)=>{c.drawImage(I.bilhete,0,0);po(c,t,[20,0],[60,150],46)},
- (c,t)=>{const i=I.viagem;c.drawImage(i,0,0);
-  for(let k=0;k<5;k++){const x=((k*90-t*(6+k))%450+450)%450-90;c.fillStyle='#e8c9a026';c.fillRect(floor(x),97+k*6,90,5);c.fillRect(floor(x)+14,94+k*6,50,3)}
-  for(let k=0;k<8;k++){const f=(t*.9+k/8)%1;c.fillStyle=`rgba(230,180,130,${.5*(1-f)})`;c.fillRect(floor(168-f*46),floor(140-f*9+sorte(k)*4),3+f*4,2+f*3)}
-  for(let k=0;k<14;k++){const f=(t*.16+sorte(k+40))%1;R(c,k%2?'#f3b6a0':'#e88f86',330-f*380,34+sorte(k)*60+f*45,2,1)}}];
+const hist=[(c,t)=>{c.drawImage(I['h-viseu'],0,0);po(c,t,[40,40],[60,-40],30);
+  for(let k=0;k<4;k++)guara(c,(t*15+k*12)%420-50,14+k%2*7+sin(t+k)*2,t*5+k)},
+ (c,t)=>{c.drawImage(I['h-sonho'],0,0);const f=.55+.25*sin(t*7)+.1*sin(t*13.7);const g=c.createRadialGradient(177,128,2,177,128,70);g.addColorStop(0,`rgba(255,200,110,${.32*f})`);g.addColorStop(1,'rgba(255,200,110,0)');c.fillStyle=g;c.fillRect(100,50,160,130);po(c,t,[130,60],[40,-50],20)},
+ (c,t)=>{c.drawImage(I['h-casa'],0,0);po(c,t,[230,20],[-90,90],34)},
+ (c,t)=>{c.drawImage(I['h-bilhete'],0,0);po(c,t,[20,0],[60,150],40)},
+ (c,t)=>{c.drawImage(I['h-partida'],0,0);c.fillStyle='rgba(255,230,170,.08)';c.fillRect(0,0,160,180);po(c,t,[0,20],[-40,40],24)},
+ (c,t)=>{c.drawImage(I['h-onibus'],0,0);
+  for(let k=0;k<10;k++){const f=(t*.9+k/10)%1;c.fillStyle=`rgba(230,190,140,${.55*(1-f)})`;c.fillRect(floor(300+f*40),floor(168-f*14+sorte(k)*5),3+f*6,2+f*4)}
+  for(let k=0;k<12;k++){const f=(t*.16+sorte(k+40))%1;R(c,k%2?'#f3b6a0':'#e88f86',330-f*380,20+sorte(k)*50+f*35,2,1)}}];
 function po(c,t,a,l,n){for(let k=0;k<n;k++){const f=(t*.05+sorte(k))%1,x=a[0]+sorte(k+7)*150+l[0]*f,y=a[1]+sorte(k+3)*90+(1-f)*24-12+sin(t*.7+k)*4,b=sin(f*PI)*(.5+.5*sin(t*1.7+k*2));c.fillStyle=`rgba(255,214,140,${lim(b)})`;c.fillRect(floor(x),floor(y),k%6?1:2,k%6?1:2)}}
 const B=[0,32,8,40,2,34,10,42,48,16,56,24,50,18,58,26,12,44,4,36,14,46,6,38,60,28,52,20,62,30,54,22,3,35,11,43,1,33,9,41,51,19,59,27,49,17,57,25,15,47,7,39,13,45,5,37,63,31,55,23,61,29,53,21];
 const aux=document.createElement('canvas');aux.width=320;aux.height=180;const ax=aux.getContext('2d');
-D.historia={fixo:[320,180],pinta(c,t,W,H,dt,e){const p=avanco($('#historia'))*4.6-.6,i=lim(floor(p),0,3),f=p<0?0:suave((p-i-.62)/.38);hist[i](c,t);
- if(f>0&&i<3){hist[i+1](ax,t);for(let y=0;y<45;y++)for(let x=0;x<80;x++)if(B[(y%8)*8+x%8]/64+(.0)<f*1.02)c.drawImage(aux,x*4,y*4,4,4,x*4,y*4,4,4)}
- const q=p<-.12?-1:p-i>.78&&i<3?i+1:i;if(e.q!==q){e.q=q;$('.abre').classList.toggle('vez',q<0);$$('.quadros figcaption').forEach((g,k)=>g.classList.toggle('vez',k==q))}}};
+D.historia={fixo:[320,180],pinta(c,t,W,H,dt,e){const N=hist.length,p=avanco($('#historia'))*(N+.6)-.6,i=lim(floor(p),0,N-1),f=p<0?0:suave((p-i-.62)/.38);hist[i](c,t);
+ if(f>0&&i<N-1){hist[i+1](ax,t);for(let y=0;y<45;y++)for(let x=0;x<80;x++)if(B[(y%8)*8+x%8]/64+(.0)<f*1.02)c.drawImage(aux,x*4,y*4,4,4,x*4,y*4,4,4)}
+ const q=p<-.12?-1:p-i>.78&&i<N-1?i+1:i;if(e.q!==q){e.q=q;$('.abre').classList.toggle('vez',q<0);$$('.quadros figcaption').forEach((g,k)=>g.classList.toggle('vez',k==q))}}};
 D.gato={fixo:[320,180],pinta(c,t){hist[2](c,t)}};
 
 /* ---- trilhas ---- */
