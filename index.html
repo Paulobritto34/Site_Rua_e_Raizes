@@ -3,7 +3,7 @@
 <title>Rua & Raízes · RPG paraense em pixel art</title>
 <meta name="claude:search" content="Site de apresentação do jogo Rua & Raízes, um RPG brasileiro em pixel art sobre a vida na cidade e no campo, no Pará. Mostra a história, o clima paraense (chuva da tarde, açaí, frutas, rio e mangue, festas, lendas, jeito de falar), o mundo, os personagens e telas do jogo. Landing page, teaser, página do jogo.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700&family=Tiny5&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700&family=Tiny5&display=swap">
 <link rel="stylesheet" href="estilo.css">
 <script>if(!matchMedia("(prefers-reduced-motion:reduce)").matches)document.documentElement.classList.add("js")</script></head><body>
 
@@ -19,10 +19,17 @@
 <main>
 <section class="faixa novidades" id="novidades"><div class="miolo">
 <span class="rotulo">Diário do desenvolvimento</span>
-<h2>Novidades</h2>
+<h2><span class="tinta">Novidades</span></h2>
 <p>O que mudou no jogo, dia a dia. A notícia mais nova fica sempre em cima.</p>
 <ol class="diario">
 <!-- NOVA ENTRADA: copie um <li> inteiro, cole logo abaixo desta linha e troque data, título, texto e imagem. A mais nova fica sempre em cima. -->
+<li><article><img src="img/g-bolsa.png" alt="Bolsa nova do jogo, com o letreiro Minhas coisas pintado em arco, frisos coloridos e a ficha da enxada ao lado" loading="lazy"><div><time datetime="2027-01-02">2 de janeiro</time><h3>Cara nova: a interface pintada como barco</h3><ul>
+<li>A interface ganhou identidade própria, inspirada na pintura dos barcos do Pará: casco branco encardido, frisos azul, amarelo e verde, letreiro pintado à mão, corda e pneu de trapiche.</li>
+<li>Já estão no jogo do PC as falas, com retrato e nome em letreiro, e a tela principal, com a plaquinha do dia pendurada por corda, a missão, as barras de vida, energia e comida e a barra de dez itens.</li>
+<li>A bolsa virou “Minhas coisas”, com a ficha de cada item ao lado e a foice redesenhada.</li>
+<li>O caderno virou um diário de bordo amarrado com corda, com abas de Missão, Receitas e Pessoas, e o que você já fez fica marcado em vermelho.</li>
+<li>O celular abre no canto direito, com o jogo aparecendo ao lado. A pausa ganhou letreiro em arco, e os balcões das lojas têm toldo listrado, nome pintado e a ficha do item.</li>
+</ul><p class="andamento"><b>Em andamento</b>Configurações, “Como jogar”, salvar, resumo do dia e a tela inicial nova. Depois vêm as telas da história, do dia a dia e do trabalho, e então a versão nova para celular.</p></div></article></li>
 <li><article><img src="img/g-campinho.png" alt="Campinho de futebol com bandeirinhas, fogueira, mangueiras e uma barraca" loading="lazy"><div><time datetime="2027-01-01">1º de janeiro</time><h3>Cidade com vida própria, roça no arrasto e sons de verdade</h3><ul>
 <li>A cidade tem 53 moradores com desenho próprio, em cores que combinam com o cenário. Cada um tem o seu dia: sai no seu horário, vai ao trabalho, à loja ou ao passeio, e volta para casa.</li>
 <li>As ruas da quadra do campinho ficaram no esquadro, com a mesma largura e esquinas iguais até o calçadão.</li>
@@ -117,7 +124,7 @@
 </ol><button class="mais" id="mais" type="button" hidden>Ver as novidades antigas</button></div></section>
 
 <section class="historia" id="historia"><div class="fixo"><canvas data-cena="historia" aria-hidden="true"></canvas><div class="abre">
-<span class="rotulo">A história</span><h2>Tudo começa em Viseu</h2>
+<span class="rotulo">A história</span><h2><span class="tinta">Tudo começa em Viseu</span></h2>
 <p>Um jovem do interior do Pará perde a mãe, que cuidava de tudo. Sem parentes por perto, ele junta o que cabe numa bolsa e parte.</p></div>
 <div class="quadros">
 <figure><img src="img/viseu.png" alt="Casa de madeira à beira do rio, ao entardecer, com palmeiras e uma canoa"><figcaption>Viseu, quase na divisa com o Maranhão. Uma casa de madeira, um rio e uma canoa.</figcaption></figure>
@@ -133,39 +140,39 @@
 <canvas class="passeio" data-cena="passeio" aria-hidden="true"></canvas></section>
 
 <div id="para">
-<section class="chuva" id="chuva"><canvas class="fundo" data-cena="chuva" role="img" aria-label="Rua com mangueira carregada, casas coloridas, orelhão e banco, enquanto a chuva da tarde passa"></canvas><div class="faixa"><div class="miolo"><h2>Aqui a chuva tem hora marcada</h2><p>No inverno paraense, o céu fecha lá pelas três da tarde. A feira cobre as bancas, o dominó faz uma pausa e todo compromisso vira “antes da chuva” ou “depois da chuva”.</p><div class="escolha"><button type="button" id="chama">Chamar a chuva</button><button type="button" id="balanca">Balançar a mangueira</button></div></div></div></section>
+<section class="chuva" id="chuva"><canvas class="fundo" data-cena="chuva" role="img" aria-label="Rua com mangueira carregada, casas coloridas, orelhão e banco, enquanto a chuva da tarde passa"></canvas><div class="faixa"><div class="miolo"><h2><span class="tinta">Aqui a chuva tem hora marcada</span></h2><p>No inverno paraense, o céu fecha lá pelas três da tarde. A feira cobre as bancas, o dominó faz uma pausa e todo compromisso vira “antes da chuva” ou “depois da chuva”.</p><div class="escolha"><button type="button" id="chama">Chamar a chuva</button><button type="button" id="balanca">Balançar a mangueira</button></div></div></div></section>
 
-<section class="faixa acai"><div class="miolo lado"><div><h2>Açaí com quê?</h2><p>É a pergunta que divide famílias. No jogo também: cada canto da cidade tem a sua certeza, e ninguém pretende mudar de ideia.</p>
+<section class="faixa acai"><div class="miolo lado"><div><h2><span class="tinta">Açaí com quê?</span></h2><p>É a pergunta que divide famílias. No jogo também: cada canto da cidade tem a sua certeza, e ninguém pretende mudar de ideia.</p>
 <div class="escolha"><button type="button" data-r="“Agora sim. Puxa uma cadeira que já é de casa.”">Peixe frito e farinha</button><button type="button" data-r="“Granola? Tá doido, é?”">Granola e banana</button></div><p class="resp" id="resp" aria-live="polite">Escolha com cuidado. Tem gente olhando.</p><div class="juri" aria-hidden="true"><i class="sp" style="--img:url(img/v-cida.png);--fw:20;--fh:32"></i><i class="sp" style="--img:url(img/v-zeca.png);--fw:20;--fh:32"></i><i class="sp" style="--img:url(img/v-dona_rosa.png);--fw:20;--fh:32"></i><i class="sp" style="--img:url(img/v-pescador.png);--fw:24;--fh:32"></i></div></div>
 <div><h3>Na mesa e na rua</h3><p>Tacacá de fim de tarde, com jambu que faz a boca tremer. Maniçoba, que leva dias no fogo e não aceita pressa. Farinha d’água, pupunha com café, peixe do cais e doce de cupuaçu.</p><div class="mesa" aria-hidden="true"><img src="img/x-paneiro.png" style="--w:20;--h:21;" alt=""><img src="img/c-cupuacu.png" style="--w:14;--h:14;" alt=""><img src="img/c-acai.png" style="--w:13;--h:14;" alt=""><img src="img/c-caju.png" style="--w:12;--h:14;" alt=""><img src="img/x-cesto.png" style="--w:24;--h:15;" alt=""></div></div></div></section>
 
-<section class="faixa pomar"><div class="miolo"><h2>Sombra, fruta e quintal</h2><p>Os pés que crescem por aqui são os da nossa terra. E sim, manga cai na cabeça.</p><div class="arvores"><figure><img src="img/x-acai.png" style="--w:114;--h:113;" alt=""><img class="fruta" src="img/c-acai.png" style="--w:13;--h:14" alt=""><figcaption>Açaí</figcaption></figure><figure><img src="img/x-cupuacu.png" style="--w:114;--h:73;" alt=""><img class="fruta" src="img/c-cupuacu.png" style="--w:13;--h:14" alt=""><figcaption>Cupuaçu</figcaption></figure><figure><img src="img/x-manga.png" style="--w:128;--h:113;" alt=""><img class="fruta" src="img/c-manga.png" style="--w:13;--h:14" alt=""><figcaption>Manga</figcaption></figure><figure><img src="img/x-bacuri.png" style="--w:74;--h:88;" alt=""><figcaption>Ipê-amarelo</figcaption></figure><figure><img src="img/x-pupunha.png" style="--w:78;--h:73;" alt=""><figcaption>Banana</figcaption></figure><figure><img src="img/x-buriti.png" style="--w:78;--h:98;" alt=""><figcaption>Embaúba</figcaption></figure></div></div></section>
+<section class="faixa pomar"><div class="miolo"><h2><span class="tinta">Sombra, fruta e quintal</span></h2><p>Os pés que crescem por aqui são os da nossa terra. E sim, manga cai na cabeça.</p><div class="arvores"><figure><img src="img/x-acai.png" style="--w:114;--h:113;" alt=""><img class="fruta" src="img/c-acai.png" style="--w:13;--h:14" alt=""><figcaption>Açaí</figcaption></figure><figure><img src="img/x-cupuacu.png" style="--w:114;--h:73;" alt=""><img class="fruta" src="img/c-cupuacu.png" style="--w:13;--h:14" alt=""><figcaption>Cupuaçu</figcaption></figure><figure><img src="img/x-manga.png" style="--w:128;--h:113;" alt=""><img class="fruta" src="img/c-manga.png" style="--w:13;--h:14" alt=""><figcaption>Manga</figcaption></figure><figure><img src="img/x-bacuri.png" style="--w:74;--h:88;" alt=""><figcaption>Ipê-amarelo</figcaption></figure><figure><img src="img/x-pupunha.png" style="--w:78;--h:73;" alt=""><figcaption>Banana</figcaption></figure><figure><img src="img/x-buriti.png" style="--w:78;--h:98;" alt=""><figcaption>Embaúba</figcaption></figure></div></div></section>
 
-<section class="ribeira" id="ribeira"><canvas class="fundo" data-cena="ribeira" role="img" aria-label="Palafitas, trapiche, canoa e guarás vermelhos no mangue, com a maré subindo e descendo"></canvas><div class="faixa"><div class="miolo"><h2>O rio é rua também</h2><p>Casa em palafita, canoa amarrada, guará vermelho no mangue e caranguejo na lama. A maré enche e vaza, e quem mora na beira aprende a ler a água.</p></div></div></section>
+<section class="ribeira" id="ribeira"><canvas class="fundo" data-cena="ribeira" role="img" aria-label="Palafitas, trapiche, canoa e guarás vermelhos no mangue, com a maré subindo e descendo"></canvas><div class="faixa"><div class="miolo"><h2><span class="tinta">O rio é rua também</span></h2><p>Casa em palafita, canoa amarrada, guará vermelho no mangue e caranguejo na lama. A maré enche e vaza, e quem mora na beira aprende a ler a água.</p></div></div></section>
 
-<section class="festa"><canvas class="bandeiras" data-cena="bandeiras" aria-hidden="true"></canvas><div class="faixa"><div class="miolo"><h2>Quando tem festa, a cidade inteira vai</h2><div class="tres"><div><h3>Carimbó</h3><p>Saia rodando, tambor chamando e gente de toda idade na roda.</p></div><div><h3>Arraial</h3><p>Fogueira, comida de panela e quadrilha no meio da rua.</p></div><div><h3>Aparelhagem</h3><p>Som alto, luz para todo lado e o nome de alguém gritado no microfone.</p></div><div><h3>Açaí novo</h3><p>A safra chega e vira motivo para juntar produtores, vizinhos e curiosos.</p></div><div><h3>Dia de pescador</h3><p>Barco enfeitado no cais e muita história de peixe que escapou.</p></div><div><h3>Fé</h3><p>Um grande encontro de comunidade, inspirado com respeito no Círio.</p></div></div></div></div><canvas class="baile" data-cena="festa" role="img" aria-label="Aparelhagem Trovão Azul com luzes, bandeirinhas e gente dançando"></canvas></section>
+<section class="festa"><canvas class="bandeiras" data-cena="bandeiras" aria-hidden="true"></canvas><div class="faixa"><div class="miolo"><h2><span class="tinta">Quando tem festa, a cidade inteira vai</span></h2><div class="tres"><div><h3>Carimbó</h3><p>Saia rodando, tambor chamando e gente de toda idade na roda.</p></div><div><h3>Arraial</h3><p>Fogueira, comida de panela e quadrilha no meio da rua.</p></div><div><h3>Aparelhagem</h3><p>Som alto, luz para todo lado e o nome de alguém gritado no microfone.</p></div><div><h3>Açaí novo</h3><p>A safra chega e vira motivo para juntar produtores, vizinhos e curiosos.</p></div><div><h3>Dia de pescador</h3><p>Barco enfeitado no cais e muita história de peixe que escapou.</p></div><div><h3>Fé</h3><p>Um grande encontro de comunidade, inspirado com respeito no Círio.</p></div></div></div></div><canvas class="baile" data-cena="festa" role="img" aria-label="Aparelhagem Trovão Azul com luzes, bandeirinhas e gente dançando"></canvas></section>
 
-<section class="lenda"><div class="faixa"><div class="miolo"><h2>De noite, a mata conversa</h2><ul><li>Um assobio fino, e ninguém na estrada. Dizem que é a <b>Matinta</b>.</li><li>Pegadas viradas para o lado errado. Coisa do <b>Curupira</b>.</li><li>Um moço de branco que não tira o chapéu na festa. Será o <b>Boto</b>?</li><li>Quando o rio se mexe sem vento, os antigos falam baixo da <b>Cobra Grande</b>.</li></ul><p>Verdade ou invenção? Os moradores não vão contar. Nós também não.</p></div></div><canvas class="mata" data-cena="lenda" role="img" aria-label="Mata escura iluminada por uma lamparina, com vaga-lumes e olhos entre as árvores"></canvas></section>
+<section class="lenda"><div class="faixa"><div class="miolo"><h2><span class="tinta">De noite, a mata conversa</span></h2><ul><li>Um assobio fino, e ninguém na estrada. Dizem que é a <b>Matinta</b>.</li><li>Pegadas viradas para o lado errado. Coisa do <b>Curupira</b>.</li><li>Um moço de branco que não tira o chapéu na festa. Será o <b>Boto</b>?</li><li>Quando o rio se mexe sem vento, os antigos falam baixo da <b>Cobra Grande</b>.</li></ul><p>Verdade ou invenção? Os moradores não vão contar. Nós também não.</p></div></div><canvas class="mata" data-cena="lenda" role="img" aria-label="Mata escura iluminada por uma lamparina, com vaga-lumes e olhos entre as árvores"></canvas></section>
 
-<section class="faixa fala" id="fala"><canvas class="carapana" width="9" height="8" aria-hidden="true"></canvas><div class="miolo"><h2>Fala daqui</h2><dl><div><dt>Égua!</dt><dd>Serve para susto, alegria, raiva e tudo que couber no meio.</dd></div><div><dt>Pai d’égua</dt><dd>Bom demais. O maior elogio que alguém pode receber.</dd></div><div><dt>Pavulagem</dt><dd>Quando a pessoa está se achando. Galinha também conta.</dd></div><div><dt>Piqueno</dt><dd>Pequeno, com carinho. O gato vai ouvir muito isso.</dd></div><div><dt>Tá lavado!</dt><dd>Ensopado, de suor ou de chuva. Às vezes dos dois.</dd></div><div><dt>Carapanã</dt><dd>O mosquito que sabe onde você mora.</dd></div></dl></div></section>
+<section class="faixa fala" id="fala"><canvas class="carapana" width="9" height="8" aria-hidden="true"></canvas><div class="miolo"><h2><span class="tinta">Fala daqui</span></h2><dl><div><dt>Égua!</dt><dd>Serve para susto, alegria, raiva e tudo que couber no meio.</dd></div><div><dt>Pai d’égua</dt><dd>Bom demais. O maior elogio que alguém pode receber.</dd></div><div><dt>Pavulagem</dt><dd>Quando a pessoa está se achando. Galinha também conta.</dd></div><div><dt>Piqueno</dt><dd>Pequeno, com carinho. O gato vai ouvir muito isso.</dd></div><div><dt>Tá lavado!</dt><dd>Ensopado, de suor ou de chuva. Às vezes dos dois.</dd></div><div><dt>Carapanã</dt><dd>O mosquito que sabe onde você mora.</dd></div></dl></div></section>
 </div>
 
-<section class="faixa espera" id="jogo"><div class="miolo"><span class="rotulo">O jogo hoje</span><div class="lado"><div><h2>Um lugar para viver, no seu ritmo</h2></div><div><p>Rua & Raízes é um RPG de vida em mundo aberto, para PC e celular. Plante, pesque, trabalhe, crie seus bichos, faça amigos e caia na festa. Siga a história ou deixe para amanhã.</p><p>O que tem depois da ponte, a gente prefere que você descubra jogando.</p></div></div>
+<section class="faixa espera" id="jogo"><div class="miolo"><span class="rotulo">O jogo hoje</span><div class="lado"><div><h2><span class="tinta">Um lugar para viver, no seu ritmo</span></h2></div><div><p>Rua & Raízes é um RPG de vida em mundo aberto, para PC e celular. Plante, pesque, trabalhe, crie seus bichos, faça amigos e caia na festa. Siga a história ou deixe para amanhã.</p><p>O que tem depois da ponte, a gente prefere que você descubra jogando.</p></div></div>
 <ul class="recursos">
 <li><img src="img/g-rua-da-banca.png" alt="" loading="lazy"><h3>Duas trilhas, três finais</h3><p>Cidade ou campo. A história já vai do começo aos créditos, ainda em teste.</p></li>
 <li><img src="img/g-roca.png" alt="" loading="lazy"><h3>Roça e pomar</h3><p>21 plantas de canteiro e 11 frutíferas que dão fruta de novo.</p></li>
 <li><img src="img/g-barcos.png" alt="" loading="lazy"><h3>Rio e mangue</h3><p>Canoa e rabeta no trapiche, pesca de tarrafa e caranguejo na maré baixa.</p></li>
 <li><img src="img/g-gruta.png" alt="" loading="lazy"><h3>A Gruta</h3><p>Pedra para minerar, e quartzo e ametista lá no fundo.</p></li>
-<li><img src="img/g-pasto.png" alt="" loading="lazy"><h3>Bichos e fazenda</h3><p>Galinhas, codornas, cabras, ovelhas, patos e búfalo, construções que sobem de nível e o gato que veio junto.</p></li>
-<li><img src="img/g-toque.png" alt="" loading="lazy"><h3>PC e celular</h3><p>No celular, joystick e toque. A versão para Android está em teste.</p></li>
+<li><img src="img/g-curral.png" alt="" loading="lazy"><h3>Bichos e fazenda</h3><p>Galinhas, codornas, cabras, ovelhas, patos e búfalo, construções que sobem de nível e o gato que veio junto.</p></li>
+<li><img src="img/g-tela.png" alt="" loading="lazy"><h3>PC e celular</h3><p>No celular, joystick e toque. A versão para Android está em teste.</p></li>
 </ul>
 </div><canvas class="pasto" data-cena="bichos" role="img" aria-label="Codorna, galinha, pato, cabra, porco, ovelha, vaca e búfalo soltos no pasto"></canvas></section>
 
-<section id="mundo" aria-label="O mundo"><div class="faixa"><div class="miolo"><span class="rotulo">O mapa</span><h2>Um mundo que vai da cidade ao mar</h2><p>Suba na bicicleta e continue rolando a página. O gato vai na cestinha.</p></div></div>
+<section id="mundo" aria-label="O mundo"><div class="faixa"><div class="miolo"><span class="rotulo">O mapa</span><h2><span class="tinta">Um mundo que vai da cidade ao mar</span></h2><p>Suba na bicicleta e continue rolando a página. O gato vai na cestinha.</p></div></div>
 <div class="viagem"><div class="fixo"><canvas data-cena="mundo" role="img" aria-label="Passeio de bicicleta pela cidade, pelo campo, pela mata, pela beira do rio e pelo cais"></canvas>
 <ol class="placas"><li><b>Cidade</b><span>Buzina, feira e vizinho na calçada.</span></li><li><b>Campo</b><span>Terra batida, curral e sombra de mangueira.</span></li><li><b>Mata</b><span>Samaúmas e silêncio demais.</span></li><li><b>Beira do rio</b><span>Palafita, açaí e lama no pé.</span></li><li><b>Cais</b><span>De onde saem os barcos.</span></li></ol></div></div></section>
 
-<section class="faixa gente" id="gente"><div class="miolo"><span class="rotulo">Personagens</span><h2>Quem você encontra</h2>
+<section class="faixa gente" id="gente"><div class="miolo"><span class="rotulo">Personagens</span><h2><span class="tinta">Quem você encontra</span></h2>
 <div class="elenco">
 <div><img src="img/protagonista.png" alt=""><span><h3>Você</h3><p>Recém-chegado de Viseu, com um gato, uma bolsa e uma semente.</p></span></div>
 <div><img src="img/toninho.png" alt=""><span><h3>Toninho</h3><p>Motorista do ônibus. Sabe todas as fofocas da estrada.</p></span></div>
@@ -177,15 +184,21 @@
 <div><i class="sp anda" style="--img:url(img/capivara.png);--fw:28;--fh:22;--row:3"></i><span><h3>Capivaras</h3><p>Não têm pressa nenhuma. Fazem parte da paisagem.</p></span></div>
 </div></div></section>
 
-<section class="gato"><canvas data-cena="gato" role="img" aria-label="Gato laranja sentado ao sol, no chão de madeira"></canvas><div><h2>O gato veio junto</h2><p>Ele era da sua mãe e viajou dentro da bolsa. O nome também é você quem dá.</p><p>Ele não fala nada, mas repara em tudo. Principalmente nas suas escolhas.</p></div></section>
+<section class="gato"><canvas data-cena="gato" role="img" aria-label="Gato laranja sentado ao sol, no chão de madeira"></canvas><div><h2><span class="tinta">O gato veio junto</span></h2><p>Ele era da sua mãe e viajou dentro da bolsa. O nome também é você quem dá.</p><p>Ele não fala nada, mas repara em tudo. Principalmente nas suas escolhas.</p></div></section>
 
 <section class="faixa telas" id="telas"><div class="miolo">
-<div class="topo"><div><span class="rotulo">Galeria</span><h2>Telas do desenvolvimento</h2></div><div><button id="ant" aria-label="Tela anterior">&lt;</button> <button id="prox" aria-label="Próxima tela">&gt;</button></div></div>
+<div class="topo"><div><span class="rotulo">Galeria</span><h2><span class="tinta">Telas do desenvolvimento</span></h2></div><div><button id="ant" aria-label="Tela anterior">&lt;</button> <button id="prox" aria-label="Próxima tela">&gt;</button></div></div>
 <div class="rolo" id="rolo" tabindex="0" role="region" aria-label="Galeria de telas do jogo">
+<figure><img src="img/g-tela.png" alt="Tela do jogo com a plaquinha do dia pendurada por corda, a missão, as barras de vida, energia e comida e a barra de dez itens" loading="lazy"><figcaption>A tela principal nova, com a plaquinha do dia pendurada por corda.</figcaption></figure>
+<figure><img src="img/g-falas.png" alt="Seu Valdir falando dentro da cabana, numa caixa de texto com retrato e nome em letreiro" loading="lazy"><figcaption>As falas, com retrato e nome em letreiro.</figcaption></figure>
+<figure><img src="img/g-bolsa.png" alt="Bolsa com o letreiro Minhas coisas, ferramentas em quadrados e a ficha da enxada ao lado" loading="lazy"><figcaption>A bolsa nova, “Minhas coisas”.</figcaption></figure>
+<figure><img src="img/g-caderno.png" alt="Caderno aberto com abas de Missão, Receitas e Pessoas, a missão A primeira colheita e a página de hoje" loading="lazy"><figcaption>O caderno virou diário de bordo.</figcaption></figure>
+<figure><img src="img/g-pausa.png" alt="Tela de pausa com o letreiro Pausa em arco, botões de tábua e pneus pendurados" loading="lazy"><figcaption>A pausa, com letreiro em arco.</figcaption></figure>
+<figure><img src="img/g-loja.png" alt="Balcão da loja de sementes com toldo listrado, cheiro-verde e ração à venda e a ficha do item" loading="lazy"><figcaption>A loja de sementes, com toldo listrado.</figcaption></figure>
 <figure><img src="img/g-lojas.png" alt="Padaria por dentro, com piso xadrez, vitrine de pães, balcão e mesinhas" loading="lazy"><figcaption>As lojas por dentro, no estilo novo.</figcaption></figure>
 <figure><img src="img/g-fazenda.png" alt="Mata da fazenda com rio, ponte de madeira e ipê-amarelo" loading="lazy"><figcaption>A mata da fazenda, com o rio e a ponte.</figcaption></figure>
+<figure><img src="img/g-curral.png" alt="Curral com vacas malhadas, um búfalo na lama, estábulo de telha e cocho de palha" loading="lazy"><figcaption>O curral, com as vacas e o búfalo.</figcaption></figure>
 <figure><img src="img/g-inicio.png" alt="Tela de início com o protagonista e o gato num trapiche, olhando a vila ao pôr do sol" loading="lazy"><figcaption>A tela de início nova.</figcaption></figure>
-<figure><img src="img/g-toque.png" alt="Jogo no celular, com aviso de toque no chão para andar e toque na pessoa para usar" loading="lazy"><figcaption>No celular, tudo por toque.</figcaption></figure>
 <figure><img src="img/g-pomar.png" alt="Pomar com coqueiro, jaqueira, pupunheira e cacaueiro carregados" loading="lazy"><figcaption>O pomar, com fruta para colher de novo.</figcaption></figure>
 <figure><img src="img/g-roca.png" alt="Canteiros com abóbora, melancia, abacaxi, tomate e milho" loading="lazy"><figcaption>A roça, com 21 plantas diferentes.</figcaption></figure>
 <figure><img src="img/g-barcos.png" alt="Protagonista remando uma canoa ao lado do trapiche" loading="lazy"><figcaption>De canoa, saindo do trapiche.</figcaption></figure>
@@ -198,17 +211,11 @@
 <figure><img src="img/g-igreja.png" alt="Igrejinha branca e azul numa rua com bancos e bicicleta" loading="lazy"><figcaption>A igrejinha da rua.</figcaption></figure>
 <figure><img src="img/g-campinho.png" alt="Campinho de futebol com bandeirinhas, fogueira, mangueiras e uma barraca" loading="lazy"><figcaption>O campinho, com bandeirinhas e fogueira.</figcaption></figure>
 <figure><img src="img/g-posto.png" alt="Posto da estrada com mercearia, bomba de gasolina e a ponte de madeira sobre o rio" loading="lazy"><figcaption>O posto da estrada e a ponte de madeira.</figcaption></figure>
-<figure><img src="img/g-padaria.png" alt="Padaria por dentro, com forno de lenha, vitrine de pães e balcão" loading="lazy"><figcaption>A padaria, agora por dentro.</figcaption></figure>
 <figure><img src="img/g-rua-da-banca.png" alt="Rua com feira, banca de jornal, padaria e mercadinho" loading="lazy"><figcaption>A rua da banca, com feira, padaria e mercadinho.</figcaption></figure>
 <figure><img src="img/g-praca.png" alt="Praça com chafariz, coreto, mangueiras, quadro de avisos e balanço" loading="lazy"><figcaption>A Praça Central, com coreto, chafariz e mangueiras.</figcaption></figure>
 <figure><img src="img/g-patio.png" alt="Pátio de carros usados ao lado de uma casa com placa de quartos" loading="lazy"><figcaption>O pátio de carros usados do Valdir.</figcaption></figure>
 <figure><img src="img/g-ruas.png" alt="Ruas de casas coloridas, com quintais, caixas d'água e varais" loading="lazy"><figcaption>As ruas de casas do bairro.</figcaption></figure>
-<figure><img src="img/g-dona-lucia.png" alt="Dona Lúcia dentro do centro comunitário" loading="lazy"><figcaption>Dona Lúcia no centro comunitário.</figcaption></figure>
-<figure><img src="img/g-entrega.gif" alt="Protagonista jogando o jornal na porta de uma casa" loading="lazy"><figcaption>O jornal voando até a porta.</figcaption></figure>
-<figure><img src="img/g-gato.gif" alt="Gato laranja na calçada, perto do protagonista" loading="lazy"><figcaption>O gato, sempre por perto.</figcaption></figure>
 <figure><img src="img/g-sitio.png" alt="Sítio com casa de madeira, curral, roça plantada e mata em volta" loading="lazy"><figcaption>O sítio do Seu Benedito.</figcaption></figure>
-<figure><img src="img/g-canteiro.png" alt="Protagonista regando o canteiro no sítio" loading="lazy"><figcaption>Regando o canteiro no sítio.</figcaption></figure>
-<figure><img src="img/g-pasto.png" alt="Bois pastando perto de uma mangueira" loading="lazy"><figcaption>Os bois no pasto.</figcaption></figure>
 </div></div></section>
 
 </main>
