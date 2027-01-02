@@ -312,7 +312,7 @@ footer p{color:#f3e2c0}
 /* PINTURA DE BARCO (02/01): a cara nova da interface do jogo, com casco branco encardido, frisos coloridos e letreiro pintado à mão */
 :root{--casco:#f4ecd6;--casco2:#e6d8b4;--friso-az:#2f6ea8;--friso-am:#e0b03a;--friso-vd:#4f8a4a;--friso-vm:#b8412f;--letra:"Alfa Slab One",Georgia,serif}
 main section:not(.chuva):not(.ribeira) h2{position:relative;display:inline-block;margin-top:4px;padding:.34em .62em .42em;font:400 clamp(28px,3.8vw,48px)/1.08 var(--letra);letter-spacing:.01em;
- background:radial-gradient(circle at 12% 30%,#0000 0 60%,#7a5a3a14 61% 64%,#0000 65%),radial-gradient(circle at 84% 70%,#0000 0 50%,#7a5a3a12 51% 55%,#0000 56%),linear-gradient(var(--casco),var(--casco2));
+ background:repeating-linear-gradient(90deg,#0000 0 64px,#7a5a3a12 64px 66px),linear-gradient(var(--casco),var(--casco2));
  border:3px solid #3a1a0a;border-radius:8px;box-shadow:inset 0 0 0 3px #fff8e6,inset 0 -5px 0 #d7c49a,0 5px 0 #1b0d05;color:var(--friso-vm);text-shadow:0 2px 0 #3a1a0a55}
 main section:not(.chuva):not(.ribeira) h2::after{content:"";position:absolute;left:10px;right:10px;bottom:-14px;height:9px;background:linear-gradient(var(--friso-az) 0 4px,var(--friso-am) 4px 6px,var(--friso-vd) 6px 9px);border-radius:0 0 3px 3px;box-shadow:0 2px 0 #1b0d05}
 main section:not(.chuva):not(.ribeira) h2{margin-bottom:34px}
@@ -335,3 +335,4 @@ main section:not(.chuva):not(.ribeira) h2{margin-bottom:34px}
 .rolo figure{border-left:4px solid var(--madeira2);border-right:4px solid var(--madeira2);border-bottom:4px solid var(--madeira2)}
 .mais{font-family:var(--letra);font-weight:400}
 @media(max-width:600px){main section:not(.chuva):not(.ribeira) h2{display:block}}
+main .rotulo{display:block;width:max-content;max-width:100%}
