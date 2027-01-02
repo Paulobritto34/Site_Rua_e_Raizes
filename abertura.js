@@ -110,7 +110,7 @@
     }
     function quebra(){
       fim=true; tFim=performance.now(); marcar(); dica.textContent="Pai d’égua! Pode entrar.";
-      pecas.forEach(function(p){ var lado=(p.x+p.w/2)<96?-1:1; p.solta=true; p.vx=lado*(60+Math.random()*120); p.vy=-120-Math.random()*140; p.va=lado*(2+Math.random()*4) });
+      pecas.forEach(function(p){ var lado=(p.x+p.w/2)<96?-1:1; p.solta=true; p.vx=lado*(90+Math.random()*140); p.vy=-50-Math.random()*90; p.va=lado*(2+Math.random()*4) });
       lasca(40,true); bater.disabled=true;
     }
     function fechar(){
